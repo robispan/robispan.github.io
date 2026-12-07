@@ -1,5 +1,5 @@
 /* ============================================================
-   LightPulse — marketing page
+   Heart Buddy — marketing page
    Palette sampled from the app itself; contrast verified in
    contrast-check.md. Never use the `font:` shorthand: WebKit
    silently drops a shorthand containing var().
@@ -352,16 +352,14 @@ h3 {
   background-color: var(--screen-bg);
 }
 
-/* Crops the App Store caption off each frame and shows only the app screen:
-   source card occupies x 154–1166, y 800–2868 of a 1320×2868 image. */
+/* Raw app screens (1320x2868), filled to the frame from the top. */
 .device__screen img {
   position: absolute;
-  top: 0;
-  left: -15.217%;
-  width: 130.435%;
-  max-width: none;
-  height: auto;
-  transform: translateY(-27.894%);
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
 }
 
 .device--hero { --dw: clamp(215px, 60vw, 300px); }
