@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Heart Buddy — Privacy Policy</title>
-<meta name="description" content="Heart Buddy privacy policy — how the iOS app stores, encrypts, and processes your heart-rate data.">
+<meta name="description" content="Heart Buddy privacy policy — how the iOS app stores, encrypts, and processes your health data.">
 <meta name="theme-color" content="#FFFBF7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101418" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/app-icon.png" type="image/png">
@@ -33,9 +33,9 @@
 <main id="main" class="doc">
   <div class="wrap doc__inner">
     <div class="doc__head">
-<p class="eyebrow">Updated 12 December 2026</p>
+<p class="eyebrow">Updated 29 December 2026</p>
 <h1>Heart Buddy Privacy Policy</h1>
-<p class="lede">How Heart Buddy stores, encrypts, and processes your heart-rate data.</p>
+<p class="lede">How Heart Buddy stores, encrypts, and processes your health data.</p>
 <p>Heart Buddy was called LightPulse until 15 November 2026, and HeartSnap before 29 September 2026. Only the name changed.</p>
     </div>
       <section aria-labelledby="uses-heading">
@@ -48,8 +48,8 @@
           </li>
           <li>
             <strong>Apple Health</strong> (optional, write-only) when you save
-            a measurement, so it appears alongside your other health
-            data.
+            a measurement, or log blood pressure, weight, blood sugar or
+            sleep, so it appears alongside your other health data.
           </li>
           <li>
             <strong>Your mail app</strong>, only if you choose
@@ -68,15 +68,18 @@
       <section aria-labelledby="storage-heading">
         <h2 id="storage-heading">Storage and access</h2>
         <p>
-          All Heart Buddy-owned data — your heart-rate measurements, the optional
-          context tag and how you felt, and the details you choose to add about
-          yourself (date of birth, biological sex) — is stored in your iCloud
-          account's private database. Heart Buddy does not have access to this
+          All Heart Buddy-owned data — your heart-rate measurements (with the heartbeat
+          timing behind stress and heart rate variability), the optional context
+          tag and how you felt, what you log (blood pressure, weight, blood
+          sugar, cholesterol and sleep), your test results, and the details you
+          choose to add about yourself (date of birth, biological sex, height,
+          weight) — is stored in your iCloud account's private database. Heart Buddy does not have access to this
           data.
         </p>
         <p>
-          A copy of each heart-rate measurement is also written to Apple Health on
-          your device so that it appears alongside your other health data.
+          If you allow it, a copy of each heart-rate measurement, and of each blood
+          pressure, weight, blood sugar and sleep entry, is also written to Apple
+          Health on your device. Cholesterol and test results are not.
           Heart Buddy never reads from Apple Health; the write is one-way.
         </p>
       </section>
@@ -84,13 +87,14 @@
       <section aria-labelledby="encryption-heading">
         <h2 id="encryption-heading">Encryption</h2>
         <p>
-          Your data is encrypted in transit and at rest. The context tag and
-          feeling attached to each measurement, and everything in your profile
-          (date of birth, biological sex), are end-to-end
+          Your data is encrypted in transit and at rest. The context tag,
+          feeling and heartbeat timing attached to each measurement, the values
+          you log, your test scores, and everything in your profile (date of
+          birth, biological sex, height, weight) are end-to-end
           encrypted using CloudKit's encrypted-values feature, which means they
           remain encrypted under your iCloud key even when Advanced Data
-          Protection is off. Other fields (heart-rate value, timestamp,
-          internal record IDs) are encrypted at rest under Apple-held keys;
+          Protection is off. Other fields (heart-rate value, the kind of entry or test,
+          timestamp, internal record IDs) are encrypted at rest under Apple-held keys;
           full end-to-end encryption for those requires Advanced Data
           Protection in your iCloud settings.
         </p>
@@ -108,13 +112,15 @@
         <ul>
           <li>
             <strong>Usage analytics</strong> (Google Firebase Analytics). Which
-            features you open, whether a measurement started, finished, or
-            failed, and which subscription steps you reached.
-            <strong>No heart-rate value and no context tag is ever included</strong>
-            — these events record that something happened, never what it
-            measured. Each measurement carries a randomly generated session
-            identifier, used only to match a failed measurement to its
-            diagnostics. Heart Buddy never sets a user ID, so nothing is tied to
+            features you open, whether a measurement started, finished, failed,
+            or was stopped, which kind of log or test you used, and which
+            subscription steps you reached.
+            <strong>No heart-rate value and no context tag is ever included.</strong>
+            When you finish a test or log blood pressure, the event also carries the
+            range the result falls in (for example “normal” or “moderate”), but
+            never your answers, scores or the numbers you logged. Each measurement carries a randomly generated session
+            identifier, used only to match an unfinished
+            measurement to its diagnostics. Heart Buddy never sets a user ID, so nothing is tied to
             you as a person.
           </li>
           <li>
@@ -124,11 +130,12 @@
             can be fixed.
           </li>
           <li>
-            <strong>Failed-measurement diagnostics</strong> (Google Cloud
-            Firestore). When a measurement fails to produce a result,
-            Heart Buddy uploads why it failed, how long it ran, your device model
-            and iOS version, and a log of the measurement attempt — how many
-            pulses were detected, how many were rejected, and when the camera,
+            <strong>Unfinished-measurement diagnostics</strong> (Google Cloud
+            Firestore). When a measurement ends without a result, because it
+            failed, you stopped it, or you left the screen, Heart Buddy uploads
+            why it ended, how long it ran, your device model
+            and iOS version, and a log of the measurement attempt — roughly
+            how many pulses were detected and how many were rejected, and when the camera,
             finger contact and screen changed. <strong>No heart-rate value and
             no pulse timing appear in it.</strong> Each record is deleted
             automatically within 90 days. This is what makes it possible to fix
@@ -163,7 +170,7 @@
           account.
         </p>
         <p>
-          The analytics, crash reports, and failed-measurement diagnostics
+          The analytics, crash reports, and unfinished-measurement diagnostics
           described above are processed under GDPR Art. 6(1)(f) — legitimate
           interests, namely keeping the app working and fixing measurement
           failures. Some of that data is derived from a heart-rate
@@ -182,9 +189,9 @@
         <h2 id="uninstall-heading">Uninstall behaviour</h2>
         <p>
           When you delete Heart Buddy, iOS may ask whether you also want to
-          delete your Health data. If you tap Delete, the heart-rate samples
-          Heart Buddy wrote to Apple Health are removed. Your Heart Buddy-owned
-          measurements stored in your iCloud private database are unaffected and
+          delete your Health data. If you tap Delete, the entries
+          Heart Buddy wrote to Apple Health are removed. Your measurements, logs
+          and test results stored in your iCloud private database are unaffected and
           will return on reinstall.
         </p>
         <p>
