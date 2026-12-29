@@ -116,9 +116,12 @@
             or was stopped, which kind of log or test you used, and which
             subscription steps you reached.
             <strong>No heart-rate value and no context tag is ever included.</strong>
-            When you finish a test or log blood pressure, the event also carries the
-            range the result falls in (for example “normal” or “moderate”), but
-            never your answers, scores or the numbers you logged. Each measurement carries a randomly generated session
+            When you finish a test or log something, the event says only which kind
+            it was, never your answers, your result or the numbers you logged.
+            (App versions 1.1.0 to 1.1.3 also sent the range a test or blood
+            pressure result fell in, such as “normal” or “moderate”. Version
+            1.1.4 stopped that.) A measurement also sends technical counts, such as
+            how long it took and how many pulses were detected. Each measurement carries a randomly generated session
             identifier, used only to match an unfinished
             measurement to its diagnostics. Heart Buddy never sets a user ID, so nothing is tied to
             you as a person.
