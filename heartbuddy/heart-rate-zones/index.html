@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heart rate zones calculator by age</title>
+<meta name="description" content="Enter your age to see your estimated maximum heart rate and four exercise zones in BPM: light, moderate, vigorous and near max. Free, no sign-up.">
+<link rel="canonical" href="https://robispan.github.io/heartbuddy/heart-rate-zones/">
+<meta property="og:title" content="Heart rate zones calculator by age">
+<meta property="og:description" content="Enter your age to see your estimated maximum heart rate and four exercise zones in BPM: light, moderate, vigorous and near max. Free, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://robispan.github.io/heartbuddy/heart-rate-zones/">
+<meta property="og:image" content="https://robispan.github.io/heartbuddy/assets/app-icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="apple-itunes-app" content="app-id=6753652702">
+<meta name="theme-color" content="#FFFBF7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101418" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/app-icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..600&family=Nunito:wght@400..800&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../tools.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Heart rate zones calculator", "url": "https://robispan.github.io/heartbuddy/heart-rate-zones/", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap site-head__inner">
+    <a class="wordmark" href="../">
+      <img src="../assets/app-icon.png" alt="" width="1024" height="1024" decoding="async">
+      <span>Heart Buddy</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../pulse-counter/">Pulse counter</a>
+      <a href="../heart-rate-zones/">Heart rate zones</a>
+      <a class="btn btn--sm" href="https://apps.apple.com/us/app/heart-buddy-pulse-stress/id6753652702?ppid=aeadfa10-b269-4d10-95bd-ed26f5cce29b">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <div class="wrap doc__inner">
+    <div class="doc__head">
+      <p class="eyebrow">Free tool</p>
+      <h1>Heart rate zones by age</h1>
+      <p class="lede">Enter your age to see your four exercise zones in BPM.</p>
+    </div>
+      <div class="tool">
+        <label class="tool__label" for="age">Your age</label>
+        <input class="tool__input" id="age" type="number" inputmode="numeric" min="18" max="100" value="40">
+        <p class="tool__unit" id="max" role="status">Estimated maximum: 180 BPM</p>
+        <table class="zones">
+          <thead><tr><th scope="col">Zone</th><th scope="col">BPM</th></tr></thead>
+          <tbody>
+            <tr><td>1. Light <small>Under 64% of maximum</small></td><td id="z1">under 115</td></tr>
+            <tr><td>2. Moderate <small>64 to 76%</small></td><td id="z2">115–138</td></tr>
+            <tr><td>3. Vigorous <small>77 to 93%</small></td><td id="z3">139–168</td></tr>
+            <tr><td>4. Near max <small>94% and up</small></td><td id="z4">169 and up</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <section aria-labelledby="how">
+        <h2 id="how">Where the numbers come from</h2>
+        <p>The maximum is an estimate: 208 minus 0.7 times your age, from <a href="https://pubmed.ncbi.nlm.nih.gov/11153730/">Tanaka and colleagues, 2001</a>. The moderate and vigorous ranges are the 64&ndash;76% and 77&ndash;93% of maximum heart rate used in US physical activity guidance.</p>
+        <p>People of the same age can have quite different maximums, so treat the edges as a guide. How hard it feels counts too: in moderate activity you <a href="https://www.cdc.gov/physical-activity-basics/measuring/index.html">can talk but not sing</a>.</p>
+      </section>
+
+      <section aria-labelledby="questions">
+        <h2 id="questions">Common questions</h2>
+        <div class="qa">
+          <h3>Why is this different from 220 minus age?</h3>
+          <p>220 minus age is an older rule of thumb. The two agree at 40. Above 40 this one gives a higher maximum, and below 40 a lower one.</p>
+        </div>
+        <div class="qa">
+          <h3>Why four zones and not five?</h3>
+          <p>Many watches use five. These four follow the ranges in public activity guidance, so &ldquo;moderate&rdquo; here means the same as in the weekly activity advice.</p>
+        </div>
+        <div class="qa">
+          <h3>How do I check my heart rate after exercise?</h3>
+          <p>Stop, find your pulse and use the <a href="../pulse-counter/">pulse counter</a>. Your heart rate starts dropping as soon as you stop, so check it right away.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="app">
+        <h2 id="app">Measure with your iPhone camera</h2>
+        <div class="notice app-card">
+          <p>Heart Buddy measures your heart rate from a fingertip on the back camera, in about 15 seconds. You don&rsquo;t count anything. Three measurements a day are free, with no account.</p>
+          <a class="btn" href="https://apps.apple.com/us/app/heart-buddy-pulse-stress/id6753652702?ppid=aeadfa10-b269-4d10-95bd-ed26f5cce29b">Download on the App&nbsp;Store</a>
+        </div>
+      </section>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap site-foot__inner">
+    <div class="site-foot__brand">
+      <img src="../assets/app-icon.png" alt="" width="1024" height="1024" loading="lazy" decoding="async">
+      <span>Heart Buddy</span>
+    </div>
+    <div class="site-foot__text">
+      <p>For general wellness only. This page does not diagnose or treat any condition. If something feels off, talk to a doctor.</p>
+    </div>
+    <p class="site-foot__meta">&copy; 2027 Heart Buddy</p>
+    <nav class="site-foot__links" aria-label="Heart Buddy pages">
+      <a href="../pulse-counter/">Pulse counter</a>
+      <a href="../heart-rate-zones/">Heart rate zones</a>
+      <a href="../support/">Support</a>
+      <a href="../privacy/">Privacy policy</a>
+      <a href="../terms/">Terms of use</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="heart-rate-zones.js" defer></script>
+</body>
+</html>

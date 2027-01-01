@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse counter: tap to find your heart rate without a watch</title>
+<meta name="description" content="Find your pulse and tap along with each beat to get your heart rate in BPM. Free, no watch, no sign-up. Works on any phone or computer.">
+<link rel="canonical" href="https://robispan.github.io/heartbuddy/pulse-counter/">
+<meta property="og:title" content="Pulse counter: tap to find your heart rate without a watch">
+<meta property="og:description" content="Find your pulse and tap along with each beat to get your heart rate in BPM. Free, no watch, no sign-up. Works on any phone or computer.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://robispan.github.io/heartbuddy/pulse-counter/">
+<meta property="og:image" content="https://robispan.github.io/heartbuddy/assets/app-icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="apple-itunes-app" content="app-id=6753652702">
+<meta name="theme-color" content="#FFFBF7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101418" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/app-icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..600&family=Nunito:wght@400..800&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../tools.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pulse counter", "url": "https://robispan.github.io/heartbuddy/pulse-counter/", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap site-head__inner">
+    <a class="wordmark" href="../">
+      <img src="../assets/app-icon.png" alt="" width="1024" height="1024" decoding="async">
+      <span>Heart Buddy</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../pulse-counter/">Pulse counter</a>
+      <a href="../heart-rate-zones/">Heart rate zones</a>
+      <a class="btn btn--sm" href="https://apps.apple.com/us/app/heart-buddy-pulse-stress/id6753652702?ppid=aeadfa10-b269-4d10-95bd-ed26f5cce29b">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <div class="wrap doc__inner">
+    <div class="doc__head">
+      <p class="eyebrow">Free tool</p>
+      <h1>Pulse counter</h1>
+      <p class="lede">Tap along with your pulse to get your heart rate in BPM. No watch needed.</p>
+    </div>
+      <div class="tool">
+        <p class="tool__value" id="value">--</p>
+        <p class="tool__unit">BPM</p>
+        <p class="tool__status" id="status" role="status">Find your pulse, then tap the button on every beat.</p>
+        <button class="btn tool__tap" id="tap" type="button">Tap on each beat</button>
+        <button class="tool__reset" id="reset" type="button">Start again</button>
+      </div>
+      <section aria-labelledby="find">
+        <h2 id="find">How to find your pulse</h2>
+        <ol>
+          <li>Turn one hand palm up.</li>
+          <li>Put the tips of your index and middle fingers on that wrist, below the base of the thumb.</li>
+          <li>Press lightly until you feel the beat. If you can&rsquo;t, move your fingers a little or press slightly harder.</li>
+          <li>With the phone lying flat, tap the button on each beat, using the hand you&rsquo;re measuring.</li>
+        </ol>
+        <p>Use your fingertips, not your thumb: the thumb has a pulse of its own. For a resting number, sit still for a few minutes first.</p>
+      </section>
+
+      <section aria-labelledby="questions">
+        <h2 id="questions">Common questions</h2>
+        <div class="qa">
+          <h3>What is a usual resting heart rate?</h3>
+          <p>Most adults are between 60 and 100 BPM at rest, and some active people are below 60, according to <a href="https://medlineplus.gov/ency/article/007856.htm">MedlinePlus</a>.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I do this without the button?</h3>
+          <p>Yes. Count the beats for 15 seconds and multiply by 4. Counting for 30 seconds and doubling it is less affected by one missed beat.</p>
+        </div>
+        <div class="qa">
+          <h3>Is what I tap saved?</h3>
+          <p>No. The count stays in this page and disappears when you close it.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="app">
+        <h2 id="app">Measure with your iPhone camera</h2>
+        <div class="notice app-card">
+          <p>Heart Buddy measures your heart rate from a fingertip on the back camera, in about 15 seconds. You don&rsquo;t count anything. Three measurements a day are free, with no account.</p>
+          <a class="btn" href="https://apps.apple.com/us/app/heart-buddy-pulse-stress/id6753652702?ppid=aeadfa10-b269-4d10-95bd-ed26f5cce29b">Download on the App&nbsp;Store</a>
+        </div>
+      </section>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap site-foot__inner">
+    <div class="site-foot__brand">
+      <img src="../assets/app-icon.png" alt="" width="1024" height="1024" loading="lazy" decoding="async">
+      <span>Heart Buddy</span>
+    </div>
+    <div class="site-foot__text">
+      <p>For general wellness only. This page does not diagnose or treat any condition. If something feels off, talk to a doctor.</p>
+    </div>
+    <p class="site-foot__meta">&copy; 2027 Heart Buddy</p>
+    <nav class="site-foot__links" aria-label="Heart Buddy pages">
+      <a href="../pulse-counter/">Pulse counter</a>
+      <a href="../heart-rate-zones/">Heart rate zones</a>
+      <a href="../support/">Support</a>
+      <a href="../privacy/">Privacy policy</a>
+      <a href="../terms/">Terms of use</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="pulse-counter.js" defer></script>
+</body>
+</html>
